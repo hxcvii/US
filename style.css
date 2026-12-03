@@ -1,9 +1,9 @@
-@font-face{font-family:Ravi;font-weight:300;font-display:swap;src:url(fonts/Ravi-Light.ttf) format('truetype')}
-@font-face{font-family:Ravi;font-weight:400;font-display:swap;src:url(fonts/Ravi-Regular.ttf) format('truetype')}
-@font-face{font-family:Ravi;font-weight:500;font-display:swap;src:url(fonts/Ravi-Medium.ttf) format('truetype')}
-@font-face{font-family:Ravi;font-weight:600;font-display:swap;src:url(fonts/Ravi-SemiBold.ttf) format('truetype')}
-@font-face{font-family:Ravi;font-weight:700;font-display:swap;src:url(fonts/Ravi-Bold.ttf) format('truetype')}
-@font-face{font-family:Ravi;font-weight:900;font-display:swap;src:url(fonts/Ravi-ExtraBlack.ttf) format('truetype')}
+@font-face{font-family:Ravi;font-weight:300;font-display:swap;src:url(Ravi-Light.ttf) format('truetype')}
+@font-face{font-family:Ravi;font-weight:400;font-display:swap;src:url(Ravi-Regular.ttf) format('truetype')}
+@font-face{font-family:Ravi;font-weight:500;font-display:swap;src:url(Ravi-Medium.ttf) format('truetype')}
+@font-face{font-family:Ravi;font-weight:600;font-display:swap;src:url(Ravi-SemiBold.ttf) format('truetype')}
+@font-face{font-family:Ravi;font-weight:700;font-display:swap;src:url(Ravi-Bold.ttf) format('truetype')}
+@font-face{font-family:Ravi;font-weight:900;font-display:swap;src:url(Ravi-ExtraBlack.ttf) format('truetype')}
 :root{--bg:#FBF3F0;--card:rgba(255,255,255,.78);--ink:#3B2A2D;--mute:#8E7A7C;--line:rgba(123,57,73,.10);--rose:#D9657F;--rose2:#F4B6C2;--wine:#7B3949;--gold:#B8935A;--blush:#F8E3E3;--nav:rgba(255,252,250,.92);--sh:0 8px 24px rgba(123,57,73,.08);--out:#EADBD8;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#1F1618;--card:rgba(255,255,255,.07);--ink:#F7E9E7;--mute:#B9A3A5;--line:rgba(255,255,255,.10);--rose:#EE8AA0;--blush:#3A2429;--nav:rgba(34,24,27,.94);--sh:none;--out:#120C0E}}
 html{scroll-padding-top:env(safe-area-inset-top,0px)}
