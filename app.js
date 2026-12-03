@@ -1,0 +1,10 @@
+const fa=n=>String(n).replace(/\d/g,d=>'۰۱۲۳۴۵۶۷۸۹'[d]);
+const ev={12:['۲۰:۳۰','شام دونفره'],19:['۱۸:۰۰','تماشای فیلم با هم'],26:['—','سالگرد آشنایی']};
+const g=document.getElementById('grid');
+['ش','ی','د','س','چ','پ','ج'].forEach(h=>g.insertAdjacentHTML('beforeend',`<div class="h">${h}</div>`));
+g.insertAdjacentHTML('beforeend','<div></div>');
+for(let i=1;i<=30;i++)g.insertAdjacentHTML('beforeend',`<div class="d${ev[i]?' ev':''}${i==12?' today':''}" data-d="${i}">${fa(i)}</div>`);
+g.onclick=e=>{const d=e.target.closest('.d');if(!d)return;g.querySelectorAll('.sel').forEach(x=>x.classList.remove('sel'));d.classList.add('sel');const n=d.dataset.d;document.getElementById('evh').textContent='رویدادهای '+fa(n)+' آذر';const c=document.getElementById('evc');c.style.display='flex';if(ev[n]){c.querySelector('small').textContent=ev[n][0];c.querySelector('b').textContent=ev[n][1]}else c.style.display='none'};
+const scr=document.querySelectorAll('.screen'),tb=document.querySelectorAll('.tabbar button');
+tb.forEach(b=>b.onclick=()=>{tb.forEach(x=>x.classList.toggle('on',x==b));scr.forEach(s=>s.classList.toggle('on',s.id==b.dataset.t))});
+document.getElementById('sb').onclick=()=>{const i=document.getElementById('inp');if(!i.value.trim())return;const n=document.createElement('div');n.className='note me';n.append(i.value);const s=document.createElement('small');s.textContent='من — الان';n.append(s);document.getElementById('notes').append(n);i.value='';n.scrollIntoView({block:'end'})};
