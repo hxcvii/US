@@ -1,0 +1,1 @@
+window.US_CONFIG={url:"https://norlyretcxrpygjixzsn.supabase.co",key:"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Im5vcmx5cmV0Y3hycHlnaml4enNuIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTYyOTIzMTQsImV4cCI6MjExMTg2ODMxNH0.68lPZPaMLWzQuxTpQQ5GXCHU1i-0RqtxT_Qm4tsJKRc"}; // کلید anon عمومی است و RLS از داده‌ها محافظت می‌کند
